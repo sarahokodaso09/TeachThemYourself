@@ -27,5 +27,5 @@ function getMonthName(month) {
         return "Invalid Month";
     }
 }
-
+console.log(getMonthName(1));
 module.exports = getMonthName;
